@@ -1,0 +1,1 @@
+# Python-ile-10-matematik-sorusunda-yaz-l-m-geli-tirme
